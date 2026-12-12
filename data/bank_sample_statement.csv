@@ -1,0 +1,8 @@
+Date,Description,Debit,Credit,Category
+2026-10-01,Salary,0,250000,Income
+2026-10-02,Bolt ride,3500,0,Transportation
+2026-10-03,Shop rite,15000,0,Shopping
+2026-10-04,Online transfer,0,20000,Income
+2026-10-05,Netflix,5000,0,Subscription
+2026-10-06,Food purchase,8000,0,Food
+2026-10-07,Electricity bill,12000,0,Utilities
